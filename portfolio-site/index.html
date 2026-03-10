@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay Mani S S — Full Stack Developer</title>
+    <meta name="description"
+        content="Full Stack Developer specializing in React, Node.js, and modern web applications. View my projects and get in touch.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo"><span class="logo-accent">Sanjay</span> Mani</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="btn btn-nav">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Sanjay<br>Mani</span>
+                </h1>
+                <h2 class="hero-role">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-subtitle">I am a motivated Full Stack Developer fresher with a strong foundation in web
+                    development. I enjoy building user-friendly applications and continuously improving my skills in
+                    modern development technologies.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-secondary">
+                        Get In Touch
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <span class="connect-text">Connect with me</span>
+                    <a href="https://github.com/Sanjaymani_18" target="_blank" class="social-icon medium"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sanjay-mani-s-s-08160b373" target="_blank" class="social-icon medium"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon medium"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="profile-container">
+                    <div class="profile-glow"></div>
+                    <img src="assets/images/profile-640.jpg" alt="Sanjay Mani" class="profile-image" loading="lazy" decoding="async" onerror="this.src='assets/images/profile.png'">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-code"></i> Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-desc">A selection of projects showcasing my full-stack development skills</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-layer-group"></i> All
+                </button>
+                <button class="filter-btn" data-filter="fullstack">
+                    <i class="fas fa-server"></i> Full Stack
+                </button>
+                <button class="filter-btn" data-filter="frontend">
+                    <i class="fas fa-palette"></i> Frontend
+                </button>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills modern-skills">
+        <div class="container">
+            <div class="skills-header-left">
+                <h2 class="skills-title"><span class="accent-number">04.</span> Skills & Technologies</h2>
+                <div class="title-line"></div>
+                <p class="skills-subtitle">Technologies I've been working with recently and have extensive experience
+                    in.</p>
+            </div>
+
+            <div class="skills-filter">
+                <button class="skill-tab active"><i class="fas fa-code"></i> Frontend</button>
+                <button class="skill-tab"><i class="fas fa-server"></i> Backend</button>
+                <button class="skill-tab"><i class="fas fa-cloud"></i> Cloud & DevOps</button>
+                <button class="skill-tab"><i class="fas fa-wrench"></i> Tools</button>
+            </div>
+
+            <div class="tech-grid">
+                <!-- HTML -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-html5" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>HTML</h4>
+                            <span>Expert</span>
+                        </div>
+                        <div class="tech-percentage">95%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 95%"></div>
+                    </div>
+                </div>
+                <!-- CSS -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-css3-alt" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>CSS</h4>
+                            <span>Expert</span>
+                        </div>
+                        <div class="tech-percentage">90%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <!-- JS -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-js-square" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>JavaScript/JS</h4>
+                            <span>Expert</span>
+                        </div>
+                        <div class="tech-percentage">90%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <!-- React -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-react" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>React</h4>
+                            <span>Expert</span>
+                        </div>
+                        <div class="tech-percentage">85%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Node.js -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-node-js" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>Node.js</h4>
+                            <span>Intermediate</span>
+                        </div>
+                        <div class="tech-percentage">80%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <!-- Java -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fab fa-java" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>Java</h4>
+                            <span>Intermediate</span>
+                        </div>
+                        <div class="tech-percentage">80%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <!-- MongoDB -->
+                <div class="tech-card">
+                    <div class="tech-card-header">
+                        <div class="tech-icon"><i class="fas fa-leaf" style="color:#00d8ff;"></i></div>
+                        <div class="tech-info">
+                            <h4>MongoDB</h4>
+                            <span>Intermediate</span>
+                        </div>
+                        <div class="tech-percentage">75%</div>
+                    </div>
+                    <div class="tech-progress-bar">
+                        <div class="tech-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> About</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm an early-career <strong>full-stack developer</strong> passionate about building scalable web
+                        applications that deliver exceptional user experiences.</p>
+                    <p>Experienced in <strong>React</strong> frontend development paired with
+                        <strong>Node.js/Express</strong> backend architecture, I focus on writing clean, maintainable
+                        code with modern UI/UX principles including 3D effects and micro-interactions.
+                    </p>
+                    <p>Currently enhancing projects like an <strong>AI Resume Builder</strong> and <strong>Event
+                            Management System</strong> to showcase end-to-end development skills.</p>
+                    <a href="#contact" class="btn btn-primary about-cta">
+                        <i class="fas fa-handshake"></i> Let's Work Together
+                    </a>
+                </div>
+                <div class="about-stats">
+                    <div class="stat" data-count="5">
+                        <h3>0<span class="stat-plus">+</span></h3>
+                        <span>Projects Built</span>
+                    </div>
+                    <div class="stat" data-count="3">
+                        <h3>0<span class="stat-plus">+</span></h3>
+                        <span>Tech Stacks</span>
+                    </div>
+                    <div class="stat" data-count="14">
+                        <h3>0<span class="stat-plus">+</span></h3>
+                        <span>Hours Coded</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light"><i class="fas fa-paper-plane"></i> Contact</span>
+                <h2 class="section-title light">Let's Work Together</h2>
+                <p class="section-desc light">Ready for full-stack opportunities, internships, or freelance projects.
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have a project idea or opportunity? I'd love to hear from you. Drop me a message and let's create
+                        something amazing together.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sanjaymani@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Sanjaymani_18" target="_blank" aria-label="GitHub" class="social-link medium"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sanjay-mani-s-s-08160b373" target="_blank" aria-label="LinkedIn" class="social-link medium"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter" class="social-link medium"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Email" class="social-link medium"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder=" " required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Sanjay Mani. Crafted with <i class="fas fa-heart"></i> and lots of <i
+                        class="fas fa-coffee"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/hero3d.js"></script>
+</body>
+
+</html>
